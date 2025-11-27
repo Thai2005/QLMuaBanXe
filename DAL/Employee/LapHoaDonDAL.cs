@@ -51,7 +51,7 @@ namespace QLMuaBanXe.DAL
                 db.CloseConnect();
             }
         }
-        public void SaveHoaDon(string maKH, List<(string MaXe, int SoLuong, decimal DonGia)> chiTiet, string maNV)
+        public void SaveHoaDon(string maKH, List<(string MaXe, int SoLuong, decimal DonGia)> chiTiet)
         {
             const decimal TyGiaUSD = 25000m; // 1 USD = 25,000 VND
 
@@ -63,12 +63,11 @@ namespace QLMuaBanXe.DAL
                 // 1️⃣ Insert hóa đơn mới
                 string insertHD = @"
             INSERT INTO HoaDon (MaKH, MaNV, TongTien, NgayLap)
-            VALUES (@MaKH, @MaNV, 0, GETDATE());
+            VALUES (@MaKH, NULL, 0, GETDATE());
             SELECT TOP 1 MaHD FROM HoaDon WHERE MaKH=@MaKH ORDER BY NgayLap DESC";
 
                 SqlCommand cmdHD = new SqlCommand(insertHD, db.SqlCon, transaction);
                 cmdHD.Parameters.AddWithValue("@MaKH", maKH);
-                cmdHD.Parameters.AddWithValue("@MaNV", maNV);
                 object maHDObj = cmdHD.ExecuteScalar();
                 if (maHDObj == null || maHDObj == DBNull.Value)
                     throw new Exception("Không lấy được MaHD sau khi insert hóa đơn.");

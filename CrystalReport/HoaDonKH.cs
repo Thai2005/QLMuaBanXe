@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace QLMuaBanXe {
+namespace QLMuaBanXe.CrystalReport {
     using System;
     using System.ComponentModel;
     using CrystalDecisions.Shared;
@@ -16,14 +16,14 @@ namespace QLMuaBanXe {
     using CrystalDecisions.CrystalReports.Engine;
     
     
-    public class HoaDonNV : ReportClass {
+    public class HoaDonKH : ReportClass {
         
-        public HoaDonNV() {
+        public HoaDonKH() {
         }
         
         public override string ResourceName {
             get {
-                return "HoaDonNV.rpt";
+                return "HoaDonKH.rpt";
             }
             set {
                 // Do nothing
@@ -41,7 +41,7 @@ namespace QLMuaBanXe {
         
         public override string FullResourceName {
             get {
-                return "QLMuaBanXe.HoaDonNV.rpt";
+                return "QLMuaBanXe.CrystalReport.HoaDonKH.rpt";
             }
             set {
                 // Do nothing
@@ -111,12 +111,20 @@ namespace QLMuaBanXe {
                 return this.DataDefinition.ParameterFields[0];
             }
         }
+        
+        [Browsable(false)]
+        [DesignerSerializationVisibilityAttribute(System.ComponentModel.DesignerSerializationVisibility.Hidden)]
+        public CrystalDecisions.Shared.IParameterField Parameter_MaKH {
+            get {
+                return this.DataDefinition.ParameterFields[1];
+            }
+        }
     }
     
     [System.Drawing.ToolboxBitmapAttribute(typeof(CrystalDecisions.Shared.ExportOptions), "report.bmp")]
-    public class CachedHoaDonNV : Component, ICachedReport {
+    public class CachedHoaDonKH : Component, ICachedReport {
         
-        public CachedHoaDonNV() {
+        public CachedHoaDonKH() {
         }
         
         [Browsable(false)]
@@ -153,7 +161,7 @@ namespace QLMuaBanXe {
         }
         
         public virtual CrystalDecisions.CrystalReports.Engine.ReportDocument CreateReport() {
-            HoaDonNV rpt = new HoaDonNV();
+            HoaDonKH rpt = new HoaDonKH();
             rpt.Site = this.Site;
             return rpt;
         }

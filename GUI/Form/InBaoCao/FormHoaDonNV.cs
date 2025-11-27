@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 using CrystalDecisions.CrystalReports.Engine;
-
+using QLMuaBanXe.CrystalReport;
 namespace QLMuaBanXe
 {
     public partial class FormHoaDonNV : Form

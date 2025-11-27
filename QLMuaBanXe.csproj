@@ -95,16 +95,16 @@
     <Compile Include="DAL\Admin\ThongKeDAL.cs" />
     <Compile Include="DAL\LoginDAL.cs" />
     <Compile Include="DAL\SignUpDAL.cs" />
-    <Compile Include="FormHoaDonKH.cs">
+    <Compile Include="GUI\Form\InBaoCao\FormHoaDonKH.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FormHoaDonKH.Designer.cs">
+    <Compile Include="GUI\Form\InBaoCao\FormHoaDonKH.Designer.cs">
       <DependentUpon>FormHoaDonKH.cs</DependentUpon>
     </Compile>
-    <Compile Include="FormHoaDonNV.cs">
+    <Compile Include="GUI\Form\InBaoCao\FormHoaDonNV.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="FormHoaDonNV.Designer.cs">
+    <Compile Include="GUI\Form\InBaoCao\FormHoaDonNV.Designer.cs">
       <DependentUpon>FormHoaDonNV.cs</DependentUpon>
     </Compile>
     <Compile Include="GUI\UserControls\AdminUserControl\AdminSidebarControl.cs">
@@ -125,13 +125,13 @@
     <Compile Include="GUI\UserControls\EmployeeUserControl\LapHoaDon.Designer.cs">
       <DependentUpon>LapHoaDon.cs</DependentUpon>
     </Compile>
-    <Compile Include="HoaDonNV.cs">
+    <Compile Include="CrystalReport\HoaDonNV.cs">
       <DependentUpon>HoaDonNV.rpt</DependentUpon>
       <AutoGen>True</AutoGen>
       <SubType>Component</SubType>
       <DesignTime>True</DesignTime>
     </Compile>
-    <Compile Include="HoaDonKH.cs">
+    <Compile Include="CrystalReport\HoaDonKH.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>HoaDonKH.rpt</DependentUpon>
@@ -239,10 +239,10 @@
     <Compile Include="GUI\UserControls\CustomerUserControl\Widget.Designer.cs">
       <DependentUpon>Widget.cs</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="FormHoaDonKH.resx">
+    <EmbeddedResource Include="GUI\Form\InBaoCao\FormHoaDonKH.resx">
       <DependentUpon>FormHoaDonKH.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FormHoaDonNV.resx">
+    <EmbeddedResource Include="GUI\Form\InBaoCao\FormHoaDonNV.resx">
       <DependentUpon>FormHoaDonNV.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\UserControls\AdminUserControl\AdminSidebarControl.resx">
@@ -290,11 +290,11 @@
     <EmbeddedResource Include="GUI\Form\Login\SignInForm.resx">
       <DependentUpon>SignInForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="HoaDonNV.rpt">
+    <EmbeddedResource Include="CrystalReport\HoaDonNV.rpt">
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>HoaDonNV.cs</LastGenOutput>
     </EmbeddedResource>
-    <EmbeddedResource Include="HoaDonKH.rpt">
+    <EmbeddedResource Include="CrystalReport\HoaDonKH.rpt">
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>HoaDonKH.cs</LastGenOutput>
     </EmbeddedResource>
@@ -408,5 +408,6 @@
   <ItemGroup>
     <None Include="Resources\sheets1.png" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

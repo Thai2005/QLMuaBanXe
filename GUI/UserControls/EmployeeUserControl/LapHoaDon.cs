@@ -150,7 +150,7 @@ namespace QLMuaBanXe.EmployeeUserControl
                 }
 
                 // 2️⃣ Gọi hàm lưu vào database
-                hoaDonDAL.SaveHoaDon(maKH, chiTiet, hoaDonDAL.GetMaNV(CurrentUser.MaTK));
+                hoaDonDAL.SaveHoaDon(maKH, chiTiet);
 
                 // 3️⃣ Clear DataGridView sau khi lưu
                 dgvDanhSach.Rows.Clear();
